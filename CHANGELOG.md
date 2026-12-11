@@ -8,6 +8,13 @@ Public releases are published to wordpress.org at `X.Y.0` milestones.
 ## [Unreleased]
 
 ### Changed
+- **Tested up to WordPress 7.2 and WooCommerce 11.3.** Checked on WordPress
+  7.2 with WooCommerce 11.3.2 using the published 1.15.0 package (files
+  verified against WordPress.org's checksums): the settings screen, full and
+  incremental sync, search, add to cart from the results grid, block
+  checkout, and order reporting, with no PHP notices, warnings or
+  deprecations in the debug log. The store's existing connection was kept,
+  so connecting was not repeated on 7.2.
 - **Tested up to WordPress 7.1 and WooCommerce 11.2.** Checked on WordPress
   7.1.3 with WooCommerce 11.2.1 using the published 1.15.0 package: connect,
   full and incremental sync, search, add to cart from the results, checkout,
